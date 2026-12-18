@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vakore</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#c9d1d9; --dim:#8b949e; --accent:#58a6ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace; line-height:1.5; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 64px; }
+  header h1 { margin:0; font-size:2rem; }
+  header h1::before { content:"> "; color:var(--accent); }
+  header p { color:var(--dim); margin:6px 0 32px; }
+  h2 { font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; color:var(--dim); margin:36px 0 12px; font-weight:normal; }
+  .entry { display:flex; align-items:center; gap:18px; padding:18px; margin-bottom:12px; background:var(--panel); border:1px solid var(--border); border-radius:6px; color:inherit; text-decoration:none; transition:border-color .15s, transform .15s; }
+  .entry:hover { border-color:var(--accent); transform:translateX(8px); }
+  .icon { flex:0 0 140px; width:140px; height:140px; border-radius:6px; background:var(--bg); border:1px solid var(--border); display:flex; align-items:center; justify-content:center; font-size:4rem; overflow:hidden; }
+  .icon img { width:100%; height:100%; object-fit:cover; }
+  .info { flex:1; text-align:left; }
+  .info h3 { margin:0 0 6px; font-size:1.1rem; color:var(--accent); }
+  .info p { margin:0; color:var(--text); font-size:.9rem; }
+  .extra .info h3 { color:#d29922; }
+  footer { margin-top:40px; color:var(--dim); font-size:.85rem; }
+  footer a { color:var(--accent); }
+  @media (max-width:480px) { .entry { flex-direction:column; align-items:flex-start; } .icon { width:100%; flex-basis:auto; height:180px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Vakore</h1>
+    <p>// stuff I've made</p>
+  </header>
+
+  <h2>Projects</h2>
+
+  <!-- To use a real icon: drop a file in /icons and replace the emoji with <img src="icons/name.png" alt=""> -->
+  <a class="entry" href="https://vakore.itch.io/derisory-demo">
+    <div class="icon"><img src="icons/derisory-demo.png" alt="Derisory Demo icon"></div>
+    <div class="info">
+      <h3>Derisory Demo</h3>
+      <p>A demo of Derisory, a work-in-progress metroidvania platformer. Singleplayer, with keyboard and Xbox controller support.</p>
+    </div>
+  </a>
+
+  <a class="entry" href="https://modrinth.com/plugin/zappiergames">
+    <div class="icon"><img src="icons/zappiergames.png" alt="ZappierGames icon" style="image-rendering:pixelated"></div>
+    <div class="info">
+      <h3>ZappierGames</h3>
+      <p>A Minecraft plugin that houses various minigames such as skybattle, loothunt, parkour race, and manhunt.</p>
+    </div>
+  </a>
+
+  <h2>Extra</h2>
+
+  <a class="entry extra" href="https://vakore.github.io/secret-hitler-multiplayer/">
+    <div class="icon"><img src="icons/secret-hitler.png" alt="Secret Hitler Multiplayer icon"></div>
+    <div class="info">
+      <h3>Secret Hitler Multiplayer</h3>
+      <p>A 3D take on the social deduction party game. Singleplayer against bots, spectate bots, or play online with lobbies and voice chat.</p>
+    </div>
+  </a>
+
+  <footer>
+    <a href="https://github.com/Vakore">github.com/Vakore</a>
+  </footer>
+</main>
+</body>
+</html>
